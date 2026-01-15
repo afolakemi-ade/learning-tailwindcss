@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-chestnut: #954535;
+}
+@layer base {
+    h3 {
+        @apply text-gray-900 dark:text-white mt-5 text-base font-medium tracking-tight;
+    }
+    p{
+        @apply text-gray-500 dark:text-gray-400 mt-2 text-sm 
+    }
+    button{
+        @apply mt-6 inline-block rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-indigo-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500
+    }
+}
+@layer components{
+    .card{
+        @apply bg-white dark:bg-gray-800 rounded-lg px-6 py-8 ring shadow-xl ring-gray-900/5
+    }
+}
+@utility flex-center {
+    @apply flex items-center justify-center;
+}
